@@ -26,3 +26,24 @@
 - Bigger λ gives a flatter landscape (matches the paper)
 - Measured slopes are far below the paper's limit (limit is loose)
 - Bigger λ also gives fewer spokes and a worse fit at λ = 0.5 (my observation)
+
+## Experiment 1: random points (2 inputs, random answers, λ = 0.01, 1M steps)
+| M | Ceiling 2P - 1 | Spokes (datasets 0, 1, 2) |
+|---|---|---|
+| 5 | 21 | 5, 4, 3 |
+| 9 | 73 | 4, 5, 5 |
+| 15 | 211 | 6, 5, 6 |
+- Spoke count stays at 3–6 while the ceiling grows from 21 to 211: the ceiling is very loose here
+- Fingerprints were unique in all 9 runs (Theorem 6 holds)
+- More points gave a higher final loss: with weight decay, the network accepts mistakes rather than adding many bends
+
+## Experiment 3: where do creases land? (same 9 random-point runs)
+| M | Creases within 0.01 of a training point |
+|---|---|
+| 5 | 7 of 12 (58%) |
+| 9 | 8 of 14 (57%) |
+| 15 | 14 of 17 (82%) |
+- About 2/3 of creases pass through a training point; the rest land between points
+- Rough chance level for a random line: about 2–7%, so creases are clearly drawn to points
+- Matches the "edge" behavior in Figure 3 (odd_small) and the fingerprints' 0 entries
+- The paper says exact crease locations are an open question; this is evidence for random 2D data
