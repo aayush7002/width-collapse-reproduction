@@ -47,3 +47,4 @@
 - Rough chance level for a random line: about 2–7%, so creases are clearly drawn to points
 - Matches the "edge" behavior in Figure 3 (odd_small) and the fingerprints' 0 entries
 - The paper says exact crease locations are an open question; this is evidence for random 2D data
+- The data suggests creases land on points more often when points are close together. Testing this directly is a natural next step.

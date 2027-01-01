@@ -34,7 +34,6 @@ def train(X, Y, N=1000, step=1.0, lam=0.01, beta=np.inf, init_scale=1e-4,
         if k%print_every==0:
             print(k)
             print(loss(X,Y,theta,lam))
-        pass
 
     return theta, np.array(snapshots)
 
